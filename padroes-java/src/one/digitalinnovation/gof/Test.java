@@ -1,7 +1,6 @@
 package one.digitalinnovation.gof;
 
 import one.digitalinnovation.gof.builder.RoboBuilder;
-import one.digitalinnovation.gof.facade.Facade;
 import one.digitalinnovation.gof.observer.LogObserver;
 import one.digitalinnovation.gof.singleton.SingletonEager;
 import one.digitalinnovation.gof.singleton.SingletonLazy;
@@ -48,11 +47,6 @@ public class Test {
 		robo.mover();
 		robo.mover();
 		robo.mover();
-
-		System.out.println("\n=== FACADE ===");
-
-		Facade facade = new Facade();
-		facade.migrarCliente("Venilton", "14801788");
 
 		System.out.println("\n=== OBSERVER ===");
 
